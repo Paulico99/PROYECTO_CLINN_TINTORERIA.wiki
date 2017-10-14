@@ -1,0 +1,1 @@
+Welcome to the PROYECTO_CLINN_TINTORERIA wiki!
